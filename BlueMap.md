@@ -19,3 +19,6 @@ dynmap-marker: hammer
 
 Valid icon names are shown below:
 ![](https://i.imgur.com/CGIxFZe.png)
+
+## Attribution
+The icons used by CivsExtras are emojis designed by [OpenMoji](https://openmoji.org/) – the open-source emoji and icon project. License: CC BY-SA 4.0
