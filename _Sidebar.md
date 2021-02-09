@@ -1,0 +1,8 @@
+- [Home](https://github.com/JotaFaD/CivsExtras/wiki)
+- **Features:**
+  - Town Bar
+  - F-key Binding
+  - **Effects:**
+    - Sound
+  - **Integrations:**
+    - [BlueMap](https://github.com/JotaFaD/CivsExtras/wiki/BlueMap)
