@@ -1,4 +1,3 @@
-# BlueMap
 If BlueMap is installed, CivsExtras will hook into it automatically and display markers for Civs' regions.
 Markers are grouped by town or type, depending on the region being inside a town or not. You can toggle marker's visibility using BlueMap's sidebar.
 
