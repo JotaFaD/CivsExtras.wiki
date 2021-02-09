@@ -3,6 +3,6 @@
   - Town Bar
   - F-key Binding
 - **Effects:**
-  - Sound
+  - [Sound](https://github.com/JotaFaD/CivsExtras/wiki/Sound)
 - **Integrations:**
   - [BlueMap](https://github.com/JotaFaD/CivsExtras/wiki/BlueMap)
